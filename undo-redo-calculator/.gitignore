@@ -1,0 +1,5 @@
+*.exe
+*.out
+*.o
+undo_redo_calculator
+undo_redo_calculator.exe
